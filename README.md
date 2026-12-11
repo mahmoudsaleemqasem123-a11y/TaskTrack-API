@@ -15,3 +15,11 @@ A containerized Node.js/Express task management REST API and web UI built for **
 ### Using Docker Compose (Recommended)
 ```bash
 docker-compose up -d --build
+```
+
+## Production URL
+
+The application is deployed and publicly accessible via Render (Docker runtime):
+
+- **Live Web UI:** https://tasktrack-api-89sv.onrender.com
+- **Health Check Endpoint:** https://tasktrack-api-89sv.onrender.com/health
